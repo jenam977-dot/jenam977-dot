@@ -25,6 +25,20 @@
 - AI-assisted storytelling workflows
 
 
+
+## Verified Google Cloud badges
+
+| Badge | Score | Verify |
+|---|---|---|
+| Build an Agentic Pitch Generator | 100/100 | [Credly](https://www.credly.com/earner/earned/badge/73816539-d311-471e-a7bd-de644a6cea6f) |
+| Deploy ADK agents to Agent Runtime | 100/100 | [Credly](https://www.credly.com/earner/earned/badge/f4df1433-220e-4c83-8e4b-a03fba3975a4) |
+
+Issued 6 December 2026 by Explore Google Cloud.
+
+## Projects
+- [Tiny Arcade](https://arcade.manasonroads.cv) — 75 free browser games, leaderboards, no sign-up
+- [MANASONROADS](https://jenam977-dot.github.io/manasonroads/) — cinematic motorcycle travel
+
 ## Currently building
 - A WhatsApp booking SaaS for salons and local service businesses
 - A cinematic motorcycle documentary series — Episode 1: Nayagarh → Balangir
