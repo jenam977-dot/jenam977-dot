@@ -5,6 +5,7 @@
 ## Open source
 
 - **Primary maintainer of [Tiny Arcade](https://github.com/jenam977-dot/tiny-arcade)** — 95 free original browser games, live at [arcade.manasonroads.cv](https://arcade.manasonroads.cv/), with Cloudflare Worker + D1 leaderboards and saves. MIT licensed.
+- **Primary maintainer of [LLM Gateway Doctor](https://github.com/jenam977-dot/llm-gateway-doctor)** — zero-dependency health-check CLI for OpenAI-compatible LLM gateways (catalogue, multi-model chat checks, retries, plain-English errors, CI-friendly JSON). MIT licensed, tested in CI.
 - **Active contributor:** 29 merged pull requests across public projects (including version-fox/vfox, dgilland/pydash, meteor/meteor, fent/feedme.js) — bug fixes with reproduction cases and tests.
 - I operate a self-hosted OmniRoute/FreeLLMAPI gateway and maintain my projects through pull requests, changelogs and issue templates.
 
@@ -32,6 +33,7 @@ Issued 6 December 2026 by Explore Google Cloud.
 
 ## Projects
 - [Tiny Arcade](https://arcade.manasonroads.cv) — 95 free browser games, leaderboards, no sign-up
+- [LLM Gateway Doctor](https://github.com/jenam977-dot/llm-gateway-doctor) — health-check CLI for LLM gateways
 - [MANASONROADS](https://jenam977-dot.github.io/manasonroads/) — cinematic motorcycle travel
 
 ## Currently building
