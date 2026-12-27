@@ -10,7 +10,7 @@
 
 ## Developer tools
 
-15 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
+16 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
 
 - **[AI Code Review Gate](https://github.com/jenam977-dot/ai-code-review-gate)** — deterministic review gate for AI-assisted pull-request diffs: secrets, missing tests, unauthenticated routes, missing timeouts, and diff risk, with a PASS / REVIEW / BLOCK verdict. No LLM, no API key. [PyPI: `ai-code-review-gate`](https://pypi.org/project/ai-code-review-gate/) · `pip install ai-code-review-gate` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
 - **[MCP Guardian](https://github.com/jenam977-dot/mcp-guardian)** — deterministic, offline security scanner for MCP server configs and tool definitions: hardcoded secrets, over-broad access, tool poisoning, and rug-pull pinning, with a PASS / REVIEW / BLOCK verdict. [PyPI: `mcp-guardian-cli`](https://pypi.org/project/mcp-guardian-cli/) · `pip install mcp-guardian-cli` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
@@ -28,7 +28,7 @@
 - **[Prompt Regression Lab](https://github.com/jenam977-dot/prompt-regression-lab)** — score prompt variants against a test suite, rank them with proof, and detect drift and regressions against a baseline. [PyPI: `prompt-regression-lab`](https://pypi.org/project/prompt-regression-lab/) · `pip install prompt-regression-lab`
 - **[Log Detective](https://github.com/jenam977-dot/log-detective)** — cluster log errors, score root-cause candidates, and render an incident timeline. [PyPI: `rootcause-log-detective`](https://pypi.org/project/rootcause-log-detective/) · `pip install rootcause-log-detective`
 - **[Docker Slim Doctor](https://github.com/jenam977-dot/docker-slim-doctor)** — analyze a Dockerfile for image bloat, security risk, and cache waste, with a score, waste estimate, fix per finding, and HTML report; no Docker daemon needed. [PyPI: `docker-slim-doctor`](https://pypi.org/project/docker-slim-doctor/) · `pip install docker-slim-doctor`  
-
+- **[Migration Gate](https://github.com/jenam977-dot/migration-gate)** — deterministic, offline CI gate for Postgres/MySQL migrations: destructive operations, missing rollback, lock risk, and unsafe patterns, with a PASS / REVIEW / BLOCK verdict. No LLM, no database connection. [PyPI: `migration-gate`](https://pypi.org/project/migration-gate/) · `pip install migration-gate`
 
 ## Tech I work with
 
