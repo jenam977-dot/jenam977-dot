@@ -10,7 +10,7 @@
 
 ## Developer tools
 
-17 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
+18 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
 
 - **[Cron Chaos Lab](https://github.com/jenam977-dot/cron-chaos-lab)** — simulate a year of cron fires to catch DST spring-forward skips, fall-back doubles, self-overlap and thundering herds before production does.
 - **[AI Code Review Gate](https://github.com/jenam977-dot/ai-code-review-gate)** — deterministic review gate for AI-assisted pull-request diffs: secrets, missing tests, unauthenticated routes, missing timeouts, and diff risk, with a PASS / REVIEW / BLOCK verdict. No LLM, no API key. [PyPI: `ai-code-review-gate`](https://pypi.org/project/ai-code-review-gate/) · `pip install ai-code-review-gate` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
@@ -27,6 +27,7 @@
 - **[Repo X-Ray](https://github.com/jenam977-dot/repo-xray)** — Git code-health CLI for hotspots, bus factor, and static analysis of any repository. [PyPI: `repo-xray-scan`](https://pypi.org/project/repo-xray-scan/) · `pip install repo-xray-scan`
 - **[Dependency Time Machine](https://github.com/jenam977-dot/dependency-time-machine)** — diff two lockfiles and score supply-chain risk: tampered hashes, typosquats, install scripts, source moves, and major jumps. [PyPI: `lockfile-time-machine`](https://pypi.org/project/lockfile-time-machine/) · `pip install lockfile-time-machine`
 - **[Prompt Regression Lab](https://github.com/jenam977-dot/prompt-regression-lab)** — score prompt variants against a test suite, rank them with proof, and detect drift and regressions against a baseline. [PyPI: `prompt-regression-lab`](https://pypi.org/project/prompt-regression-lab/) · `pip install prompt-regression-lab`
+- **[Retry Storm Lab](https://github.com/jenam977-dot/retry-storm-lab)** — simulate retry storms, metastable failures, backoff, jitter and circuit breakers before production, with JSON/HTML reports and CI exit codes. [PyPI: `retry-storm-lab`](https://pypi.org/project/retry-storm-lab/) · `pip install retry-storm-lab`.
 - **[Log Detective](https://github.com/jenam977-dot/log-detective)** — cluster log errors, score root-cause candidates, and render an incident timeline. [PyPI: `rootcause-log-detective`](https://pypi.org/project/rootcause-log-detective/) · `pip install rootcause-log-detective`
 - **[Docker Slim Doctor](https://github.com/jenam977-dot/docker-slim-doctor)** — analyze a Dockerfile for image bloat, security risk, and cache waste, with a score, waste estimate, fix per finding, and HTML report; no Docker daemon needed. [PyPI: `docker-slim-doctor`](https://pypi.org/project/docker-slim-doctor/) · `pip install docker-slim-doctor`  
 - **[Migration Gate](https://github.com/jenam977-dot/migration-gate)** — deterministic, offline CI gate for Postgres/MySQL migrations: destructive operations, missing rollback, lock risk, and unsafe patterns, with a PASS / REVIEW / BLOCK verdict. No LLM, no database connection. [PyPI: `migration-gate`](https://pypi.org/project/migration-gate/) · `pip install migration-gate`
