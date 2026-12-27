@@ -10,7 +10,7 @@
 
 ## Developer tools
 
-Small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
+13 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
 
 - **[LLM Gateway Doctor](https://github.com/jenam977-dot/llm-gateway-doctor)** — health-check CLI for OpenAI-compatible LLM gateways (catalogue, multi-model chat checks, retries, plain-English errors, CI-friendly JSON). [PyPI: `llm-gateway-doctor`](https://pypi.org/project/llm-gateway-doctor/) · `pip install llm-gateway-doctor` · [dev.to write-up](https://dev.to/jenam977dot/is-your-llm-gateway-down-or-is-it-just-the-model-a-tiny-health-check-cli-5570)
 - **[Free API Doctor](https://github.com/jenam977-dot/free-api-doctor)** — health-check CLI for free AI API providers: which keys work, which models answer, and whether a failure is your key, rate limit, or the provider. [PyPI: `free-api-doctor`](https://pypi.org/project/free-api-doctor/) · `pip install free-api-doctor`
@@ -18,6 +18,15 @@ Small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies
 - **[LLM Race](https://github.com/jenam977-dot/llm-race)** — race one prompt across free LLM providers and see who answers first. [PyPI: `llm-provider-race`](https://pypi.org/project/llm-provider-race/) · `pipx install llm-provider-race`
 - **[PR Guard](https://github.com/jenam977-dot/pr-guard)** — check a pull request before you send it: linked issue, tests, scope, secrets, and CI config. [PyPI: `actions-pr-guard`](https://pypi.org/project/actions-pr-guard/) · `pipx install actions-pr-guard`
 - **[Env Doctor](https://github.com/jenam977-dot/env-doctor)** — audit `.env` files for missing keys, duplicates, placeholders, and likely secrets, with values never printed. [PyPI: `env-file-doctor`](https://pypi.org/project/env-file-doctor/) · `pip install env-file-doctor`
+
+- **[API Contract Guardian](https://github.com/jenam977-dot/api-contract-guardian)** — detect breaking OpenAPI contract changes from the CLI and in CI. [PyPI: `api-contract-guardian`](https://pypi.org/project/api-contract-guardian/) · `pip install api-contract-guardian`
+- **[Flaky Hunter](https://github.com/jenam977-dot/flaky-hunter)** — replay GitHub Actions history to find proven-flaky jobs, duration regressions with suspect commits, and wasted re-run minutes. [PyPI: `actions-flaky-hunter`](https://pypi.org/project/actions-flaky-hunter/) · `pip install actions-flaky-hunter`
+- **[Repo X-Ray](https://github.com/jenam977-dot/repo-xray)** — Git code-health CLI for hotspots, bus factor, and static analysis of any repository. [PyPI: `repo-xray-scan`](https://pypi.org/project/repo-xray-scan/) · `pip install repo-xray-scan`
+- **[Dependency Time Machine](https://github.com/jenam977-dot/dependency-time-machine)** — diff two lockfiles and score supply-chain risk: tampered hashes, typosquats, install scripts, source moves, and major jumps. [PyPI: `lockfile-time-machine`](https://pypi.org/project/lockfile-time-machine/) · `pip install lockfile-time-machine`
+- **[Prompt Regression Lab](https://github.com/jenam977-dot/prompt-regression-lab)** — score prompt variants against a test suite, rank them with proof, and detect drift and regressions against a baseline. [PyPI: `prompt-regression-lab`](https://pypi.org/project/prompt-regression-lab/) · `pip install prompt-regression-lab`
+- **[Log Detective](https://github.com/jenam977-dot/log-detective)** — cluster log errors, score root-cause candidates, and render an incident timeline. [PyPI: `rootcause-log-detective`](https://pypi.org/project/rootcause-log-detective/) · `pip install rootcause-log-detective`
+- **[Docker Slim Doctor](https://github.com/jenam977-dot/docker-slim-doctor)** — analyze a Dockerfile for image bloat, security risk, and cache waste, with a score, waste estimate, fix per finding, and HTML report; no Docker daemon needed. [PyPI: `docker-slim-doctor`](https://pypi.org/project/docker-slim-doctor/) · `pip install docker-slim-doctor`  
+
 
 ## Tech I work with
 
