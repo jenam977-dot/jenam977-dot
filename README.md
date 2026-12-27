@@ -10,8 +10,10 @@
 
 ## Developer tools
 
-13 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
+15 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
 
+- **[AI Code Review Gate](https://github.com/jenam977-dot/ai-code-review-gate)** — deterministic review gate for AI-assisted pull-request diffs: secrets, missing tests, unauthenticated routes, missing timeouts, and diff risk, with a PASS / REVIEW / BLOCK verdict. No LLM, no API key. [PyPI: `ai-code-review-gate`](https://pypi.org/project/ai-code-review-gate/) · `pip install ai-code-review-gate` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
+- **[MCP Guardian](https://github.com/jenam977-dot/mcp-guardian)** — deterministic, offline security scanner for MCP server configs and tool definitions: hardcoded secrets, over-broad access, tool poisoning, and rug-pull pinning, with a PASS / REVIEW / BLOCK verdict. [PyPI: `mcp-guardian-cli`](https://pypi.org/project/mcp-guardian-cli/) · `pip install mcp-guardian-cli` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
 - **[LLM Gateway Doctor](https://github.com/jenam977-dot/llm-gateway-doctor)** — health-check CLI for OpenAI-compatible LLM gateways (catalogue, multi-model chat checks, retries, plain-English errors, CI-friendly JSON). [PyPI: `llm-gateway-doctor`](https://pypi.org/project/llm-gateway-doctor/) · `pip install llm-gateway-doctor` · [dev.to write-up](https://dev.to/jenam977dot/is-your-llm-gateway-down-or-is-it-just-the-model-a-tiny-health-check-cli-5570)
 - **[Free API Doctor](https://github.com/jenam977-dot/free-api-doctor)** — health-check CLI for free AI API providers: which keys work, which models answer, and whether a failure is your key, rate limit, or the provider. [PyPI: `free-api-doctor`](https://pypi.org/project/free-api-doctor/) · `pip install free-api-doctor`
 - **[PR Radar](https://github.com/jenam977-dot/pr-radar)** — find GitHub pull requests that are actually mergeable, with evidence for each signal. [PyPI: `github-pr-radar`](https://pypi.org/project/github-pr-radar/) · `pipx install github-pr-radar`
