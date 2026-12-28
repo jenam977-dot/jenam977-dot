@@ -10,7 +10,7 @@
 
 ## Developer tools
 
-19 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
+21 small, focused CLIs — MIT licensed, tested in CI, zero or minimal dependencies:
 
 - **[Cron Chaos Lab](https://github.com/jenam977-dot/cron-chaos-lab)** — simulate a year of cron fires to catch DST spring-forward skips, fall-back doubles, self-overlap and thundering herds before production does.
 - **[AI Code Review Gate](https://github.com/jenam977-dot/ai-code-review-gate)** — deterministic review gate for AI-assisted pull-request diffs: secrets, missing tests, unauthenticated routes, missing timeouts, and diff risk, with a PASS / REVIEW / BLOCK verdict. No LLM, no API key. [PyPI: `ai-code-review-gate`](https://pypi.org/project/ai-code-review-gate/) · `pip install ai-code-review-gate` · [dev.to write-up](https://dev.to/jenam977dot/i-built-two-deterministic-guardrails-for-ai-assisted-coding-ai-code-review-gate-and-mcp-guardian-jhj)
@@ -33,6 +33,8 @@
 - **[Migration Gate](https://github.com/jenam977-dot/migration-gate)** — deterministic, offline CI gate for Postgres/MySQL migrations: destructive operations, missing rollback, lock risk, and unsafe patterns, with a PASS / REVIEW / BLOCK verdict. No LLM, no database connection. [PyPI: `migration-gate`](https://pypi.org/project/migration-gate/) · `pip install migration-gate`
 
 - **[Restore Point Lab](https://github.com/jenam977-dot/restore-point-lab)** — deterministic, offline backup/restore analyzer: newest actually-restorable point, RPO/RTO, site-loss and ransomware scenarios, chain single points of failure, and 3-2-1-1-0 checks. [PyPI: `restore-point-lab`](https://pypi.org/project/restore-point-lab/) · `pip install restore-point-lab`
+- **[Double Charge Lab](https://github.com/jenam977-dot/double-charge-lab)** — simulate your idempotency design: will a retry double-charge the customer? Duplicate-charge risk, score and fixes — offline, deterministic. [PyPI: `double-charge-lab`](https://pypi.org/project/double-charge-lab/) · `pip install double-charge-lab`
+- **[Cache Stampede Lab](https://github.com/jenam977-dot/cache-stampede-lab)** — simulate cache stampedes and thundering herds across Redis, CDN and origin tiers: TTL jitter, request coalescing, stale-while-revalidate and pre-warming, with a PASS / REVIEW / BLOCK verdict. [PyPI: `cache-stampede-lab`](https://pypi.org/project/cache-stampede-lab/) · `pip install cache-stampede-lab`
 
 ## Tech I work with
 
