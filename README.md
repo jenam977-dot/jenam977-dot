@@ -6,6 +6,7 @@
 
 - **Flagship: [FailureLab](https://github.com/jenam977-dot/failurelab)** — 8 interactive SRE / reliability / chaos-engineering failure simulations, live at [jenam977-dot.github.io/failurelab](https://jenam977-dot.github.io/failurelab/).
 - **Primary maintainer of [Tiny Arcade](https://github.com/jenam977-dot/tiny-arcade)** — 115 free original browser games, live at [arcade.manasonroads.cv](https://arcade.manasonroads.cv/), with Cloudflare Worker + D1 leaderboards and saves. MIT licensed.
+- **[Manas Link AI](https://t.me/manas_link_ai_bot)** — free Telegram bot: save links, set reminders, and chat with AI, all inside Telegram. Try it: [@manas_link_ai_bot](https://t.me/manas_link_ai_bot)
 - **Active contributor:** 36 merged pull requests across public projects (including version-fox/vfox, dgilland/pydash, meteor/meteor, fent/feedme.js) — bug fixes with reproduction cases and tests.
 - I operate a self-hosted OmniRoute/FreeLLMAPI gateway and maintain my projects through pull requests, changelogs and issue templates.
 
